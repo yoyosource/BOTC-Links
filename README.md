@@ -55,6 +55,7 @@ Tools that create printable scripts.
 | Name | Author | Description | Features | Discord Link |
 |:---|:---|:---|:---|:---|
 | [Blood on The Clocktower Custom Script Generator](https://github.com/LectronPusher/botc-custom-script-generator) | isuffix | ... | Supports 8.5x11" | |
+| [BOTC Script Tool by Onion](https://botc.letshare.fun/) | [Onion](https://github.com/LiWeny16) | Turn script JSON into printable player sheets and a separate Storyteller night sheet. | A4 PDF, localized official roles, homebrew icons, editable jinxes and night order | |
 | [Google Sheets Script Image Generator](https://docs.google.com/spreadsheets/d/16Z5APX8n9yQPuI8ztSR7US_PP25qcpNopEW8MeQdZk8/edit?usp=sharing) | thomas04 | ... | | |
 | [Huckler's BotC Script Generator](https://botcscriptmaker.eastus.cloudapp.azure.com/) | hucklr | ... | | |
 | [json2pdf for Blood on the Clocktower](https://github.com/chizmeeple/botc-custom-script-json2pdf) | chizmeeple | ... | Open source (Github) | |
