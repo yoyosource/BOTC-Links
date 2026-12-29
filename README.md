@@ -66,6 +66,7 @@ Tools that create printable scripts.
 | [Zalasz Tool](https://botc-homebrew-script.vercel.app/) | zalasz | Takes a homebrew JSON file and creates a printable sheet. | | |
 | [Klutzbanana](https://klutzbanana.com/builder) | absora | Script builder (and icon builder) | | |
 | [Ravenswood Studio Fancy PDF Generator](https://fancy.ravenswoodstudio.xyz/) | [johnforster](https://github.com/JohnForster) | Script builder using official-style layout | Fancy layout, colored banner, text and icon size adjustments, town and night sheets | |
+| [TLJ's Script Tool](https://script.timothyjones.io/) | [TLJ](https://github.com/TimothyJones) | Script builder with version control and custom character support | Versioning, custom character creation, script comparison and character usage counts, custom character sections (not restricted to just "townsfolk"), improved player sheets | [a_tin_can](https://discord.com/users/210012057305743360) |
 
 ## Character Collections
 Collections of custom characters and homebrew content.
